@@ -1,0 +1,51 @@
+<?php
+
+namespace App\Filament\Resources\RoomResource\Pages;
+
+use App\Filament\Resources\RoomResource;
+use Filament\Actions;
+use Filament\Resources\Pages\EditRecord;
+
+class EditRoom extends EditRecord
+{
+    protected static string $resource = RoomResource::class;
+
+    // protected function getHeaderActions(): array
+    // {
+    //     return [
+    //         Actions\DeleteAction::make(),
+    //     ];
+    // }
+
+    protected function getRedirectUrl(): string{
+        return $this->getResource()::getUrl('index');
+
+    }
+
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            Actions\Action::make('inactivar')
+                ->label('Eliminar')
+                ->icon('heroicon-o-trash')
+                ->requiresConfirmation()
+                ->color('danger')
+                ->action(function () {
+                    $record = $this->getRecord();
+                    $record->status = 0;
+                    $record->save();
+
+                    $this->redirect(RoomResource::getUrl());
+                }),
+        ];
+    }
+
+     public function getTitle(): string
+    {
+        return 'Editar Ambiente';
+    }
+
+
+
+}

@@ -1,0 +1,18 @@
+[13-Oct-2025 17:58:19 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 17:58:19 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 17:58:19 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 17:58:20 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 17:58:20 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 18:00:59 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 18:02:49 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 18:02:52 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 18:02:53 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 18:02:53 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 14:02:54 America/La_Paz] PHP Fatal error:  Cannot declare class App\Filament\Cliente\Widgets\ClientePanel, because the name is already in use in /home/soporxinfo365/public_html/produccion/app/Filament/Resources/Cliente/Widgets/ClientePanel.php on line 9
+[13-Oct-2025 18:02:54 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 14:02:54 America/La_Paz] PHP Fatal error:  Cannot declare class App\Filament\Cliente\Widgets\ClientePanel, because the name is already in use in /home/soporxinfo365/public_html/produccion/app/Filament/Resources/Cliente/Widgets/ClientePanel.php on line 9
+[13-Oct-2025 18:02:54 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 18:02:55 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[13-Oct-2025 14:02:56 America/La_Paz] PHP Fatal error:  Cannot declare class App\Filament\Cliente\Widgets\ClientePanel, because the name is already in use in /home/soporxinfo365/public_html/produccion/app/Filament/Resources/Cliente/Widgets/ClientePanel.php on line 9
+[30-Oct-2025 22:16:03 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
+[30-Oct-2025 22:17:33 UTC] PHP Warning:  Module "intl" is already loaded in Unknown on line 0
